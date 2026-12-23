@@ -1,20 +1,16 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-    <img src="assets/banner-light.png" width="100%" alt="Глеб Лозицкий — Python-разработчик из Санкт-Петербурга. Backend и AI-инструменты.">
-  </picture>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://gleblozitsky.ru/"><b>Сайт-портфолио</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://t.me/idonyx21"><b>Telegram</b></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:lozickol@gmail.com"><b>Email</b></a>
-  &nbsp;·&nbsp;
-  <a href="assets/Gleb_Lozitsky_Resume_2026-12-23.pdf"><b>Резюме PDF</b></a>
-</p>
+# Глеб Лозицкий
+
+**Python-разработчик · backend · AI-инструменты**
+
+Санкт-Петербург · открыт к предложениям о работе
+
+[Сайт-портфолио](https://gleblozitsky.ru/) &nbsp;·&nbsp; [Telegram](https://t.me/idonyx21) &nbsp;·&nbsp; [Email](mailto:lozickol@gmail.com)
+
+</div>
+
+---
 
 ## Обо мне
 
